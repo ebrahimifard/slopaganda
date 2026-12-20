@@ -1,4 +1,4 @@
-type PressItem = {
+﻿type PressItem = {
   outlet: string;
   date: string;
   title: string;
@@ -39,9 +39,9 @@ const pressItems: PressItem[] = [
   {
     outlet: "HUMAN.nl",
     date: "7 November 2026",
-    title: "‘Het is propaganda op turbostand’",
+    title: "â€˜Het is propaganda op turbostandâ€™",
     description:
-      "Misschien heb je de AI-video’s rond de Amerikaanse verkiezingscampagne voorbij zien komen. Dit heet ‘slopaganda’: generatieve AI-content die bedoeld is om politieke overtuigingen of meningen te veranderen. Universitair docent Michał Klincewicz legt uit waarom het goedkoper, sneller en vaak effectiever is dan traditionele propaganda, en hoe herhaalde blootstelling aan dezelfde boodschap die geloofwaardiger kan laten lijken, zelfs als je weet dat de video nep is.",
+      "Misschien heb je de AI-videoâ€™s rond de Amerikaanse verkiezingscampagne voorbij zien komen. Dit heet â€˜slopagandaâ€™: generatieve AI-content die bedoeld is om politieke overtuigingen of meningen te veranderen. Universitair docent MichaÅ‚ Klincewicz legt uit waarom het goedkoper, sneller en vaak effectiever is dan traditionele propaganda, en hoe herhaalde blootstelling aan dezelfde boodschap die geloofwaardiger kan laten lijken, zelfs als je weet dat de video nep is.",
     href: "https://www.instagram.com/p/DfZvlVwAWK-/",
     action: "View interview on Instagram",
     color: "bg-fuchsia-400",
@@ -50,7 +50,7 @@ const pressItems: PressItem[] = [
     outlet: "CNBC",
     date: "4 November 2026",
     title:
-      "AI-generated ‘slopaganda’ in political ads puts internet platforms on alert",
+      "AI-generated â€˜slopagandaâ€™ in political ads puts internet platforms on alert",
     description:
       "CNBC reports on the record spending on AI-generated political ads ahead of the midterm elections and the challenges they pose for internet platforms, amid a lack of federal legislation requiring disclosure of AI use in political advertising.",
     href: "https://www.cnbc.com/2026/11/03/ai-generated-slopaganda-in-political-ads-puts-platforms-on-alert.html",
@@ -60,9 +60,9 @@ const pressItems: PressItem[] = [
   {
     outlet: "MS NOW",
     date: "30 October 2026",
-    title: "SLOPAGANDA! How to combat MAGA’s AI manipulation POISONING politics",
+    title: "SLOPAGANDA! How to combat MAGAâ€™s AI manipulation POISONING politics",
     description:
-      "MS NOW examines the spread of slopaganda in the midterm elections and asks whether it can be stopped. The investigation explores the rise of AI-generated propaganda, President Trump’s embrace of it, shadowy operatives accused of using it to sway a Florida election, and an experiment showing why AI needs guardrails to protect voters and democracy.",
+      "MS NOW examines the spread of slopaganda in the midterm elections and asks whether it can be stopped. The investigation explores the rise of AI-generated propaganda, President Trumpâ€™s embrace of it, shadowy operatives accused of using it to sway a Florida election, and an experiment showing why AI needs guardrails to protect voters and democracy.",
     href: "https://www.youtube.com/watch?v=mSrEtb5uIvc",
     embed: "https://www.youtube.com/embed/mSrEtb5uIvc",
     action: "Watch on YouTube",
@@ -72,9 +72,9 @@ const pressItems: PressItem[] = [
     outlet: "TVP Info",
     date: "14 August 2026",
     title:
-      "Propaganda z wykorzystaniem sztucznej inteligencji | WYKRYWACZ KŁAMSTW",
+      "Propaganda z wykorzystaniem sztucznej inteligencji | WYKRYWACZ KÅAMSTW",
     description:
-      "TVP Info's Wykrywacz Kłamstw covers propaganda created with artificial intelligence, including an interview segment with Dr. Michal Klincewicz on slopaganda and AI-generated political communication.",
+      "TVP Info's Wykrywacz KÅ‚amstw covers propaganda created with artificial intelligence, including an interview segment with Dr. Michal Klincewicz on slopaganda and AI-generated political communication.",
     href: "https://www.youtube.com/watch?v=FF1BIk52U0M",
     embed: "https://www.youtube.com/embed/FF1BIk52U0M",
     action: "Watch on YouTube",
@@ -85,7 +85,7 @@ const pressItems: PressItem[] = [
     date: "July-August 2026",
     title: "Slopaganda",
     description:
-      "Donald Trump w mediach społecznościowych prezentował się już jako król, rycerz Jedi, papież czy Jezus. Ale Amerykanie oglądają też filmiki, w których prezydent USA jest klockiem Lego strącanym do piekła. To tania, bełkotliwa propaganda nowej ery, która zalewa już także Polskę.",
+      "Donald Trump w mediach spoÅ‚ecznoÅ›ciowych prezentowaÅ‚ siÄ™ juÅ¼ jako krÃ³l, rycerz Jedi, papieÅ¼ czy Jezus. Ale Amerykanie oglÄ…dajÄ… teÅ¼ filmiki, w ktÃ³rych prezydent USA jest klockiem Lego strÄ…canym do piekÅ‚a. To tania, beÅ‚kotliwa propaganda nowej ery, ktÃ³ra zalewa juÅ¼ takÅ¼e PolskÄ™.",
     href: "https://www.press.pl/magazyn-press/artykul/93766,slopaganda",
     action: "Read article",
     color: "bg-red-400",
@@ -94,9 +94,9 @@ const pressItems: PressItem[] = [
     outlet: "DEMAGOG",
     date: "30 July 2026",
     title:
-      "Slopaganda w Polsce. AI ożywia Leppera, podtapia polityków i prawdę",
+      "Slopaganda w Polsce. AI oÅ¼ywia Leppera, podtapia politykÃ³w i prawdÄ™",
     description:
-      "Tuskotopia, tonący okręt PiS czy Donald Trump za sterami myśliwca obrzucający protestujących odchodami. Żadna z tych sytuacji nie wydarzyła się naprawdę. Nie są to jednak przykłady dezinformacji. Rozwój generatywnej AI sprzyja powstawaniu nowych metod manipulacji odbiorcą. Takim zjawiskiem jest slopaganda.",
+      "Tuskotopia, tonÄ…cy okrÄ™t PiS czy Donald Trump za sterami myÅ›liwca obrzucajÄ…cy protestujÄ…cych odchodami. Å»adna z tych sytuacji nie wydarzyÅ‚a siÄ™ naprawdÄ™. Nie sÄ… to jednak przykÅ‚ady dezinformacji. RozwÃ³j generatywnej AI sprzyja powstawaniu nowych metod manipulacji odbiorcÄ…. Takim zjawiskiem jest slopaganda.",
     href: "https://demagog.org.pl/analizy_i_raporty/slopaganda-w-polsce-ai-ozywia-leppera-podtapia-politykow-i-prawde/",
     action: "Read article",
     color: "bg-cyan-400",
@@ -113,10 +113,10 @@ const pressItems: PressItem[] = [
     color: "bg-green-400",
   },
   {
-    outlet: "Centro Nexa su Internet & Società",
+    outlet: "Centro Nexa su Internet & SocietÃ ",
     date: "10 June 2026",
     title:
-      "195° Mercoledì di Nexa – Slopaganda: The interaction between propaganda and generative AI",
+      "195Â° MercoledÃ¬ di Nexa â€“ Slopaganda: The interaction between propaganda and generative AI",
     description:
       "Prof. Mark Alfano discusses slopaganda as a strategy for shaping the informational environments groups rely on to make decisions. The talk connects propaganda, misinformation, and generative AI slop to emerging epistemic challenges, then outlines possible interventions.",
     href: "https://nexa.polito.it/mercoledi-195/",
@@ -127,7 +127,7 @@ const pressItems: PressItem[] = [
   {
     outlet: "Cyber for Good",
     date: "June 2026",
-    title: "Michal Klincewicz : « Il faut remettre Internet au rythme de l’humain »",
+    title: "Michal Klincewicz : Â« Il faut remettre Internet au rythme de lâ€™humain Â»",
     description:
       "Interview with Michal Klincewicz on AI ethics, neuroscience, decision-making, and the sociopolitical effects of generative AI in public life, including how slopaganda uses AI-generated content to influence group decision-making.",
     href: "https://cyberforgood.org/fr/michal-klincewicz-internet-ia-rythme-humain/",
@@ -189,7 +189,7 @@ const pressItems: PressItem[] = [
     date: "12 May 2026",
     title: "Myras meme-skola 3: Slopagandan och leksakskriget",
     description:
-      "När iransk statspropaganda tar formen av en Legofilm och når miljontals tittare globalt, är det lätt att avfärda allt som lustig kuriosa. Det vore ett misstag. Explosive Medias virala klipp är ett skolboksexempel på hur samtida informationskrig fungerar, och varför journalister behöver ett nytt sätt att tänka om vad propaganda egentligen är.",
+      "NÃ¤r iransk statspropaganda tar formen av en Legofilm och nÃ¥r miljontals tittare globalt, Ã¤r det lÃ¤tt att avfÃ¤rda allt som lustig kuriosa. Det vore ett misstag. Explosive Medias virala klipp Ã¤r ett skolboksexempel pÃ¥ hur samtida informationskrig fungerar, och varfÃ¶r journalister behÃ¶ver ett nytt sÃ¤tt att tÃ¤nka om vad propaganda egentligen Ã¤r.",
     href: "https://fojo.se/verify/myras-meme-skola-3-slopagandan-och-leksakskriget/",
     action: "Read article",
     color: "bg-emerald-400",
@@ -361,9 +361,9 @@ const pressItems: PressItem[] = [
     outlet: "Sydsvenskan",
     date: "15 March 2026",
     title:
-      "Förintelsen som AI-slop: ”Jag kan inte nog understryka hur illa det kommer att bli”",
+      "FÃ¶rintelsen som AI-slop: â€Jag kan inte nog understryka hur illa det kommer att bliâ€",
     description:
-      "Nakenbilder, foton på utmärglade Förintelseöverlevare, ja till och med hela nyhetsstationer. Allt är fejk – men når miljoner människor i sociala medier. Är hela världen på väg att bli som Ryssland, där folk har slutat bry sig om sanningen?",
+      "Nakenbilder, foton pÃ¥ utmÃ¤rglade FÃ¶rintelseÃ¶verlevare, ja till och med hela nyhetsstationer. Allt Ã¤r fejk â€“ men nÃ¥r miljoner mÃ¤nniskor i sociala medier. Ã„r hela vÃ¤rlden pÃ¥ vÃ¤g att bli som Ryssland, dÃ¤r folk har slutat bry sig om sanningen?",
     href: "https://www.sydsvenskan.se/kultur/forintelsen-som-ai-slop-jag-kan-inte-nog-understryka-hur-illa-det-kommer-att-bli/",
     action: "Read article",
     color: "bg-sky-400",

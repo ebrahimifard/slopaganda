@@ -29,6 +29,15 @@ const articles: DeepDiveArticle[] = [
     ],
   },
   {
+    outlet: "VoxUkraine",
+    description:
+      "Slopaganda: How AI Turns Digital “Slop” into a Weapon of Influence",
+    summary:
+      "VoxCheck analyst Kateryna Ionova explains how low-quality AI content can become a tool for political influence. Drawing on examples from Ukraine, Poland, and the 2024 UK election, the article shows how automated campaigns scale and localize messages, target audiences through profiling, and repeat synthetic voices until they create a false sense of consensus. It also examines how emotional overload, confirmation bias, and repeated exposure can make fabricated narratives linger even after they are debunked. The article argues that slopaganda works by saturating the information environment, and recommends checking sources, avoiding engagement that boosts manipulative posts, and supporting professional fact-checking.",
+    link: "https://voxukraine.org/en/slopaganda-how-ai-turns-digital-slop-into-a-weapon-of-influence",
+    date: "June 10, 2026",
+  },
+  {
     outlet: "The Conversation",
     description:
       "Slopaganda wars: How and why the US and Iran are flooding the zone with viral AI-generated noise",

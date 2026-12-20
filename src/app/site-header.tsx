@@ -7,6 +7,7 @@ const menuItems = [
   { href: "/#introduction", label: "What is Slopaganda" },
   { href: "/news", label: "News" },
   { href: "/press-coverage", label: "Press Coverage" },
+  { href: "/oxford-word-of-the-year", label: "Oxford Word of the Year" },
   { href: "/deep-dives", label: "Deep Dives" },
   { href: "/policy-coverage", label: "Policy Coverage" },
 ];

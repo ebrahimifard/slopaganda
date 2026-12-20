@@ -1,5 +1,13 @@
 const newsItems = [
   {
+    source: "Oxford University Press",
+    date: "1 December 2026",
+    title: "Slopaganda Is the Oxford Word of the Year",
+    description:
+      'Oxford University Press names “slopaganda” its Word of the Year for 2026, recognizing the term’s rise as AI reshapes how propaganda is made and spread. OUP traces the word to the 1920s, when it described work that was poorly made or short on thought and analysis. Its modern meaning is propaganda amplified by AI, making it easier to automate and distribute. That older sense also speaks directly to pour paper: content that feels hastily produced, thin on care, and lacking substance.',
+    href: "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/",
+  },
+  {
     source: "Wikipedia",
     date: "10 November 2026",
     title: "Slopaganda mentioned on the Explosive Media page",
